@@ -9,12 +9,13 @@
 
 **Zero-Router 5 GHz Android P2P File Transfer, Full Phone Clone & Universal APK/XAPK Suite**
 
+[![Live Showcase](https://img.shields.io/badge/Live%20Showcase-GitHub%20Pages-B84B2E?style=for-the-badge&logo=githubpages&logoColor=white)](https://mohamedredaaa.github.io/moshare-releases/)
 [![Latest Release](https://img.shields.io/github/v/release/Mohamedredaaa/moshare-releases?style=for-the-badge&color=146947&label=Latest%20Version)](https://github.com/Mohamedredaaa/moshare-releases/releases/latest)
 [![Android](https://img.shields.io/badge/Android-9%2B%20(API%2028%E2%80%9335)-164334?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mohamedredaaa/moshare-releases/releases/latest)
 [![Bank-Safe DEX](https://img.shields.io/badge/Bank--Safe%20DEX-0%20Hits-0F5137?style=for-the-badge)](https://github.com/Mohamedredaaa/moshare-releases/releases/latest)
 [![Arabic RTL](https://img.shields.io/badge/Languages-English%20%2B%20Arabic%20RTL-DF7254?style=for-the-badge)](https://github.com/Mohamedredaaa/moshare-releases/releases/latest)
 
-### [Download Latest Release (v2.0.3)](https://github.com/Mohamedredaaa/moshare-releases/releases/latest)
+### [Explore Interactive Showcase Site](https://mohamedredaaa.github.io/moshare-releases/) &nbsp;•&nbsp; [Download Latest Release (v2.0.3)](https://github.com/Mohamedredaaa/moshare-releases/releases/latest)
 
 </div>
 

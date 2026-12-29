@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      const saved = localStorage.getItem('moshare-color-scheme');
+      if (saved === 'light' || saved === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch (_) {}
+    try {
+      const lang = localStorage.getItem('moshare-lang');
+      if (lang === 'ar') {
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+      }
+    } catch (_) {}
+  </script>
+  <title>MoShare — Zero-Router 5 GHz Android Transfer &amp; Phone Clone</title>
+  <meta name="description" content="MoShare is a native Android 5 GHz Direct P2P file transfer, full Phone Clone, PC &amp; iPhone Web Share, and Universal APK/XAPK suite with 100% Bank-Safe DEX isolation." />
+  <meta name="theme-color" content="#143D2F" />
+  <meta property="og:title" content="MoShare — Zero-Router 5 GHz Android Transfer &amp; Phone Clone" />
+  <meta property="og:description" content="28.7 MB/s measured 5 GHz Direct Turbo, TLS 1.3 pinned control plane, PC &amp; iPhone Web Share, and 100% Bank-Safe DEX isolation." />
+  <meta property="og:image" content="https://mohamedredaaa.github.io/moshare-releases/assets/moshare-hero-banner.png" />
+  <meta property="og:url" content="https://mohamedredaaa.github.io/moshare-releases/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://mohamedredaaa.github.io/moshare-releases/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="MoShare home">
+        <svg class="brand-mark" viewBox="0 0 256 256" width="38" height="38" aria-hidden="true">
+          <defs>
+            <linearGradient id="msPineGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#164334" />
+              <stop offset="100%" stop-color="#0E2D22" />
+            </linearGradient>
+          </defs>
+          <rect width="256" height="256" rx="60" fill="url(#msPineGrad)" />
+          <rect x="48" y="54" width="84" height="128" rx="22" fill="#DF7254" />
+          <rect x="78" y="70" width="24" height="6" rx="3" fill="#12382B" fill-opacity="0.32" />
+          <rect x="114" y="66" width="102" height="144" rx="28" fill="#12382B" />
+          <rect x="124" y="74" width="84" height="128" rx="22" fill="#F7F2E8" />
+          <rect x="154" y="90" width="24" height="6" rx="3" fill="#12382B" fill-opacity="0.22" />
+          <rect x="92" y="108" width="72" height="40" rx="20" fill="#12382B" />
+          <path d="M114 128 H142 M131 117 L142 128 L131 139" fill="none" stroke="#F4CB89" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-name">MoShare</span>
+        <span class="version-chip" id="header-version">v2.0.3</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#speed" data-i18n="navSpeed">Speed Engine</a>
+        <a href="#walkthrough" data-i18n="navScreens">Screens</a>
+        <a href="#strengths" data-i18n="navStrengths">Engineering</a>
+        <a href="#editions" data-i18n="navEditions">Editions</a>
+        <a href="#download" data-i18n="navDownload">Download</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-pill" id="lang-toggle" aria-label="Switch language">
+          <span class="lang-label-en">عربي</span>
+          <span class="lang-label-ar">EN</span>
+        </button>
+        <button type="button" class="icon-pill icon-only" id="theme-toggle" aria-label="Toggle color theme">
+          <span class="theme-icon theme-icon-to-dark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon-to-light" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </span>
+          <span class="sr-only theme-label-to-dark">Switch to dark theme</span>
+          <span class="sr-only theme-label-to-light">Switch to light theme</span>
+        </button>
+        <a class="btn btn-primary btn-compact" href="#download" data-i18n="ctaGetApk">Get APK</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- FIRST VIEWPORT: THESIS + LIVE INTERACTIVE DEVICE STAGE -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title" data-i18n="heroTitle">Transfer at 5 GHz.<br />Zero router. Zero trackers.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Native Kotlin &amp; Jetpack Compose P2P file transfer, full Android Phone Clone, PC &amp; iPhone Web Share, and Universal APK/XAPK tools — engineered with Zero-Copy TCP and 100% Bank-Safe DEX isolation.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary btn-lg" id="hero-download-btn" href="https://github.com/Mohamedredaaa/moshare-releases/releases/latest">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16" />
+              </svg>
+              <span data-i18n="heroCtaPrimary">Download Signed APK</span>
+            </a>
+            <a class="btn btn-tonal btn-lg" href="#speed" data-i18n="heroCtaSecondary">See Live Benchmarks</a>
+          </div>
+
+          <dl class="proof-strip" aria-label="Verified engineering facts">
+            <div class="proof-item">
+              <dt data-i18n="proofSpeedLabel">Measured 5 GHz Direct</dt>
+              <dd class="mono">28.7 MB/s</dd>
+            </div>
+            <div class="proof-item">
+              <dt data-i18n="proofDexLabel">Standard Bank-Safe DEX</dt>
+              <dd class="mono">0 Hits</dd>
+            </div>
+            <div class="proof-item">
+              <dt data-i18n="proofTestsLabel">Verified Unit Tests</dt>
+              <dd class="mono">241 / 241</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-stage" aria-label="Interactive MoShare app preview">
+          <div class="stage-backdrop" aria-hidden="true"></div>
+
+          <div class="dual-phones">
+            <figure class="phone-frame phone-secondary">
+              <button type="button" class="phone-screen-btn"
+                data-lightbox-src="assets/screenshots/receive-qr-dark.png"
+                data-lightbox-caption="Receive — 5 GHz Direct &amp; TLS 1.3 QR Pairing"
+                data-lightbox-caption-ar="الاستلام — اتصال مباشر 5 GHz واقتران QR مشفر TLS 1.3"
+                aria-label="Inspect Receive screen">
+                <img src="assets/screenshots/receive-qr-dark.png" alt="MoShare Receive screen showing 6-digit PIN and pairing QR code" width="520" height="1160" fetchpriority="low" />
+              </button>
+            </figure>
+
+            <figure class="phone-frame phone-primary">
+              <button type="button" class="phone-screen-btn" id="hero-active-btn"
+                data-lightbox-src="assets/screenshots/home-dark.png"
+                data-lightbox-caption="MoShare Home — Botanical Obsidian Dark Mode"
+                data-lightbox-caption-ar="الرئيسية — الوضع الداكن بهوية الصنوبر والطين"
+                aria-label="Inspect current MoShare screen">
+                <img id="hero-active-img" src="assets/screenshots/home-dark.png" alt="MoShare Android app Home screen in Botanical Dark mode" width="520" height="1160" fetchpriority="high" />
+              </button>
+            </figure>
+          </div>
+
+          <div class="stage-switcher" role="tablist" aria-label="Preview real app screens">
+            <button type="button" class="switch-chip is-active" role="tab" aria-selected="true"
+              data-screen="assets/screenshots/home-dark.png"
+              data-caption-en="Home (Dark) — Material 3 Expressive Pine &amp; Terracotta"
+              data-caption-ar="الرئيسية (داكن) — هوية الصنوبر والطين بلغة Material 3"
+              data-i18n="tabHomeDark">Dark Home</button>
+            <button type="button" class="switch-chip" role="tab" aria-selected="false"
+              data-screen="assets/screenshots/home-light.png"
+              data-caption-en="Home (Light) — Porcelain Sage tonal surfaces"
+              data-caption-ar="الرئيسية (فاتح) — تدرجات فاتحة واضحة بدون تشويش"
+              data-i18n="tabHomeLight">Light Home</button>
+            <button type="button" class="switch-chip" role="tab" aria-selected="false"
+              data-screen="assets/screenshots/home-arabic-rtl.png"
+              data-caption-en="Native Arabic RTL — 100% mirrored layout &amp; localized labels"
+              data-caption-ar="واجهة عربية أصلية RTL — انعكاس كامل وتطابق تام للنصوص"
+              data-i18n="tabHomeAr">Arabic RTL</button>
+            <button type="button" class="switch-chip" role="tab" aria-selected="false"
+              data-screen="assets/screenshots/phone-clone.png"
+              data-caption-en="Full Phone Clone — Apps, media, folders &amp; data with live ETA"
+              data-caption-ar="استنساخ الهاتف — تطبيقات ووسائط ومجلدات مع وقت متوقع فوري"
+              data-i18n="tabClone">Phone Clone</button>
+            <button type="button" class="switch-chip" role="tab" aria-selected="false"
+              data-screen="assets/screenshots/web-share.png"
+              data-caption-en="PC &amp; iPhone Web Share — Resumable browser transfer, zero app needed"
+              data-caption-ar="مشاركة الويب — نقل ثنائي للكمبيوتر والآيفون عبر المتصفح"
+              data-i18n="tabWeb">Web Share</button>
+          </div>
+          <p class="stage-caption" id="hero-stage-caption" data-i18n="stageCaptionDefault">Home (Dark) — Material 3 Expressive Pine &amp; Terracotta</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMITTED DEEP-PINE BAND: INTERACTIVE TRANSPORT BENCHMARK & ENGINE ARCHITECTURE -->
+    <section class="pine-band" id="speed">
+      <div class="container">
+        <div class="section-head section-head-on-dark">
+          <h2 data-i18n="speedHeading">Built for peak physical throughput, not router bottlenecks.</h2>
+          <p data-i18n="speedSub">
+            Select a transfer path and payload size to compare real-world hardware measurements and protocol behavior across every transport MoShare orchestrates automatically.
+          </p>
+        </div>
+
+        <div class="speed-workbench">
+          <div class="workbench-controls">
+            <div class="size-control">
+              <div class="size-header">
+                <label for="payload-slider" data-i18n="payloadLabel">Payload size</label>
+                <output id="payload-output" class="mono size-value" for="payload-slider">2.0 GB</output>
+              </div>
+              <input id="payload-slider" type="range" min="100" max="20000" step="100" value="2000" />
+              <div class="size-marks mono" aria-hidden="true">
+                <span>100 MB</span>
+                <span>5 GB</span>
+                <span>10 GB</span>
+                <span>20 GB</span>
+              </div>
+            </div>
+
+            <div class="transport-bars" id="transport-bars" role="list" aria-label="Transport speed comparison">
+              <!-- Hydrated by app.js with semantic buttons & live time estimates -->
+            </div>
+          </div>
+
+          <aside class="engine-blueprint" aria-label="Split control and data plane architecture">
+            <h3 data-i18n="blueprintTitle">Split Control &amp; Data Plane</h3>
+            <p class="blueprint-note" data-i18n="blueprintSub">
+              Every transfer separates cryptographic trust from raw wire velocity.
+            </p>
+
+            <div class="plane-stack">
+              <div class="plane-block">
+                <div class="plane-top">
+                  <span class="plane-tag mono">TLS 1.3</span>
+                  <strong data-i18n="planeControlTitle">Pinned Control Channel</strong>
+                </div>
+                <p data-i18n="planeControlDesc">
+                  Ephemeral X.509 certificate pinning, constant-time 6-digit PIN/token auth, adaptive hardware profiling, and SQLite resume checkpoints.
+                </p>
+              </div>
+
+              <div class="plane-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14m0 0-5-5m5 5 5-5" />
+                </svg>
+              </div>
+
+              <div class="plane-block plane-block-turbo">
+                <div class="plane-top">
+                  <span class="plane-tag mono">sendfile()</span>
+                  <strong data-i18n="planeDataTitle">Zero-Copy Direct Data Plane</strong>
+                </div>
+                <p data-i18n="planeDataDesc">
+                  Bound strictly to the private Direct interface with an ephemeral 256-bit token, configurable 1×–8× streams, and mandatory CRC32C on every APK split.
+                </p>
+              </div>
+            </div>
+
+            <div class="hw-proof-box">
+              <span class="hw-dot" aria-hidden="true"></span>
+              <span data-i18n="hwProofText">Hardware verified: Honor 70 (Android 14) ↔ Huawei BTK-AL09 (Android 12) • 80 MB in 3s • Bit-exact SHA-256.</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL PRODUCT WALKTHROUGH: FULL SCREENSHOT GALLERY WITH LIGHTBOX -->
+    <section class="section" id="walkthrough">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="galleryHeading">Every workflow, captured live on v2.0.3.</h2>
+          <p data-i18n="gallerySub">
+            Click any screen to inspect full-resolution Material 3 Expressive craft, stripped of redundant copy and cluttered modals.
+          </p>
+        </div>
+
+        <div class="gallery-mosaic">
+          <article class="shot-card">
+            <button type="button" class="shot-trigger"
+              data-lightbox-src="assets/screenshots/send-apps-picker.png"
+              data-lightbox-caption="Smart Apps Picker — Real launcher icons, +Data toggle, ETA &amp; parallel streams"
+              data-lightbox-caption-ar="مُختار التطبيقات الذكي — أيقونات حقيقية وخيار البيانات والمسارات المتوازية">
+              <img src="assets/screenshots/send-apps-picker.png" alt="Apps Picker screen showing real Android app launcher icons and selection bar" width="520" height="1160" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3 data-i18n="shotPickerTitle">Smart Content Picker &amp; 1×–8× Streams</h3>
+              <p data-i18n="shotPickerDesc">Browse installed apps with real launcher icons, photos, videos, music, and folders. Override parallel workers from strict one-by-one (1×) up to 8× inside Tune.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-trigger"
+              data-lightbox-src="assets/screenshots/connect-unified.png"
+              data-lightbox-caption="Unified Smart Connect — One card per device, automatically selecting the fastest path"
+              data-lightbox-caption-ar="الاتصال الموحد الذكي — كارت واحد لكل جهاز يختار أسرع مسار تلقائياً">
+              <img src="assets/screenshots/connect-unified.png" alt="Unified Connect screen with QR scanner and single Nearby Devices list" width="520" height="1160" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3 data-i18n="shotConnectTitle">Unified Smart Connect</h3>
+              <p data-i18n="shotConnectDesc">Merges Wi-Fi Aware, BLE OOB, and mDNS into one card per physical phone — hiding duplicate Quick Share and offline echoes.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-trigger"
+              data-lightbox-src="assets/screenshots/phone-clone.png"
+              data-lightbox-caption="Full Phone Clone — Category-level migration with Pick, Browse &amp; Folders sub-pickers"
+              data-lightbox-caption-ar="استنساخ الهاتف الكامل — نقل شامل حسب الفئات مع التخصيص الفرعي">
+              <img src="assets/screenshots/phone-clone.png" alt="Full Phone Clone screen showing 2.42 GB across 8 selectable categories" width="520" height="1160" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3 data-i18n="shotCloneTitle">Full Phone Clone</h3>
+              <p data-i18n="shotCloneDesc">Move every app split, media library, and custom folder in one run with granular sub-pickers and isolated selection state.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-trigger"
+              data-lightbox-src="assets/screenshots/web-share.png"
+              data-lightbox-caption="PC &amp; iPhone Web Share — Zero-app browser portal with PIN &amp; resumable uploads"
+              data-lightbox-caption-ar="مشاركة الويب للكمبيوتر والآيفون — نقل عبر المتصفح برمز QR و PIN">
+              <img src="assets/screenshots/web-share.png" alt="PC and iPhone Web Share screen with QR code, URL, and 6-digit browser PIN" width="520" height="1160" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3 data-i18n="shotWebTitle">PC &amp; iPhone Web Share</h3>
+              <p data-i18n="shotWebDesc">Embedded HTTP portal over Same Wi-Fi or private Direct Hotspot with QR auth, PIN guard, and conflict-locked resumable uploads.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-trigger"
+              data-lightbox-src="assets/screenshots/apk-extractor.png"
+              data-lightbox-caption="APK Extractor &amp; Universal Installer — Export .xapk/.apks and inspect ABI/minSdk before install"
+              data-lightbox-caption-ar="مستخرج APK والمثبّت الشامل — تصدير .xapk/.apks وفحص التوافق قبل التثبيت">
+              <img src="assets/screenshots/apk-extractor.png" alt="APK Extractor listing installed apps with split count and XAPK/APKS export toggle" width="520" height="1160" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3 data-i18n="shotApkTitle">Universal APK / XAPK Suite</h3>
+              <p data-i18n="shotApkDesc">Extract split bundles into .xapk or .apks, inspect .apk/.xapk/.apks/.apkm/.zip packages for ABI &amp; Android version compatibility, and audit Received APK health.</p>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="shot-trigger"
+              data-lightbox-src="assets/screenshots/home-arabic-rtl.png"
+              data-lightbox-caption="Native Arabic RTL — Complete bidirectional UI with 100% key and placeholder test parity"
+              data-lightbox-caption-ar="دعم عربي أصلي RTL — واجهة معكوسة بالكامل وتطابق تام للنصوص">
+              <img src="assets/screenshots/home-arabic-rtl.png" alt="MoShare Home screen in native Arabic right-to-left layout" width="520" height="1160" loading="lazy" />
+            </button>
+            <div class="shot-meta">
+              <h3 data-i18n="shotRtlTitle">Native Bilingual Arabic RTL</h3>
+              <p data-i18n="shotRtlDesc">One-tap EN ↔ AR toggle with mirrored icons, proper LTR isolation for IPs/PINs/speeds, and automated unit-test parity on every string.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE ENGINEERING STRENGTHS: ASYMMETRIC EDITORIAL LAYOUT -->
+    <section class="section section-tinted" id="strengths">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="strengthsHeading">Engineered like infrastructure, not a disposable utility.</h2>
+          <p data-i18n="strengthsSub">
+            38,319 lines of modular Kotlin across 15 packages, audited by multi-model adversarial security review and backed by 241 passing automated unit tests.
+          </p>
+        </div>
+
+        <div class="editorial-rows">
+          <article class="editorial-row">
+            <div class="editorial-lead">
+              <h3 data-i18n="str1Title">Compile-time Bank-Safe isolation</h3>
+              <p data-i18n="str1Body">
+                Banking apps aggressively block devices running accessibility, SMS, Call Log, or Shizuku hooks. MoShare splits into two dedicated Gradle flavors: the standard APK compiles out every privileged API and migrator at build time, verified on every release by scanning every classes*.dex binary (BANK_SAFE_HITS=0).
+              </p>
+            </div>
+            <div class="editorial-detail mono-panel" aria-label="Bank-Safe DEX verification snippet">
+              <div class="mono-panel-bar">
+                <span>DEX Verification</span>
+                <span class="status-ok">PASS</span>
+              </div>
+              <pre><code>flavor:    standard (com.moshare.app)
+signer:    CN=MoShare, OU=Mobile, L=Cairo, C=EG
+checked:   rikka/shizuku, IMoSharePrivilegedService,
+           SmsMigrator, CallLogMigrator, ContactsMigrator,
+           CalendarMigrator, SystemSettingsMigrator
+result:    BANK_SAFE_HITS=0</code></pre>
+            </div>
+          </article>
+
+          <article class="editorial-row">
+            <div class="editorial-lead">
+              <h3 data-i18n="str2Title">Zero corrupt APKs, even on parallel retries</h3>
+              <p data-i18n="str2Body">
+                Every APK and split bundle enforces hardware/slicing-by-8 CRC32C checks, per-package synchronized stale-split cleanup so old versionCode leftovers never break PackageInstaller, and a dedicated isPartialRetry control flag so retrying a single failed split preserves already-received base.apk and sibling splits.
+              </p>
+            </div>
+            <div class="editorial-detail stat-list">
+              <div class="stat-line">
+                <span data-i18n="str2Fact1Label">Integrity checksum</span>
+                <strong class="mono">Mandatory CRC32C</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str2Fact2Label">Stream modes</span>
+                <strong class="mono">Auto • 1× • 2× • 4× • 6× • 8×</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str2Fact3Label">Interrupted resume</span>
+                <strong class="mono">SQLite + Tail SHA-256</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str2Fact4Label">Public folder layout</span>
+                <strong class="mono">Download/MoShare/</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-row">
+            <div class="editorial-lead">
+              <h3 data-i18n="str3Title">Hardened Omni-Connect &amp; Quick Share interop</h3>
+              <p data-i18n="str3Body">
+                MoShare speaks native Android Quick Share (_FC9F5ED42C8A._tcp.) using UKEY2 + D2D encryption while strictly rejecting undeclared PAYLOAD_TYPE_FILE IDs and capping pre-approval BYTES memory at 1 MB. BLE OOB prefetches are Mutex-serialized with 20s failure backoff and automatic SSID-only fallback if an OEM BSSID differs.
+              </p>
+            </div>
+            <div class="editorial-detail stat-list">
+              <div class="stat-line">
+                <span data-i18n="str3Fact1Label">Android compatibility</span>
+                <strong class="mono">API 28–35 (Android 9–15)</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str3Fact2Label">Quick Share crypto</span>
+                <strong class="mono">UKEY2 + AES-CBC-HMAC</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str3Fact3Label">Kotlin source footprint</span>
+                <strong class="mono">86 files • 38,319 LOC</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str3Fact4Label">Test coverage</span>
+                <strong class="mono">118 Std + 123 Shizuku</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DUAL EDITIONS COMPARISON -->
+    <section class="section" id="editions">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="editionsHeading">Two signed editions. One clean codebase.</h2>
+          <p data-i18n="editionsSub">
+            Pick the Bank-Safe Standard edition for everyday sharing, or the Shizuku edition when migrating full app data and silent split installs.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="editions-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="colCapability">Capability</th>
+                <th scope="col">
+                  <span class="th-main" data-i18n="colStandard">Standard (Bank-Safe)</span>
+                  <span class="th-sub mono">com.moshare.app</span>
+                </th>
+                <th scope="col">
+                  <span class="th-main" data-i18n="colShizuku">Shizuku Edition</span>
+                  <span class="th-sub mono">com.moshare.app.shizuku</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="rowBankSafe">100% Bank-Safe DEX (zero Shizuku / SMS / Call Log)</td>
+                <td data-col-label="Standard" data-col-label-ar="Standard"><span class="badge-yes" data-i18n="valVerified">Verified (0 hits)</span></td>
+                <td data-col-label="Shizuku" data-col-label-ar="Shizuku"><span class="badge-neutral" data-i18n="valPrivileged">Privileged build</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="rowDirect">5 GHz Direct Turbo, Wi-Fi Aware, BLE OOB &amp; TLS 1.3 LAN</td>
+                <td data-col-label="Standard" data-col-label-ar="Standard"><span class="badge-yes" data-i18n="valIncluded">Included</span></td>
+                <td data-col-label="Shizuku" data-col-label-ar="Shizuku"><span class="badge-yes" data-i18n="valIncluded">Included</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="rowWebQs">PC &amp; iPhone Web Share + Quick Share Interop</td>
+                <td data-col-label="Standard" data-col-label-ar="Standard"><span class="badge-yes" data-i18n="valIncluded">Included</span></td>
+                <td data-col-label="Shizuku" data-col-label-ar="Shizuku"><span class="badge-yes" data-i18n="valIncluded">Included</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="rowApkSuite">APK Extractor (.apk/.xapk/.apks) &amp; Universal Installer</td>
+                <td data-col-label="Standard" data-col-label-ar="Standard"><span class="badge-yes" data-i18n="valIncluded">Included</span></td>
+                <td data-col-label="Shizuku" data-col-label-ar="Shizuku"><span class="badge-yes" data-i18n="valIncluded">Included</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="rowBatchInstall">Silent batch split-APK install &amp; /Android/data + OBB restore</td>
+                <td data-col-label="Standard" data-col-label-ar="Standard"><span class="badge-neutral" data-i18n="valSaf">Standard / SAF</span></td>
+                <td data-col-label="Shizuku" data-col-label-ar="Shizuku"><span class="badge-yes" data-i18n="valShizukuAuto">Shizuku Accelerated</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="rowHomeLayout">Home screen layout snapshot &amp; system settings clone</td>
+                <td data-col-label="Standard" data-col-label-ar="Standard"><span class="badge-neutral" data-i18n="valGuide">Wallpapers + Guide</span></td>
+                <td data-col-label="Shizuku" data-col-label-ar="Shizuku"><span class="badge-yes" data-i18n="valFullSnapshot">Full Snapshot</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE GITHUB RELEASES DOWNLOAD SECTION -->
+    <section class="section section-tinted section-download" id="download">
+      <div class="container">
+        <div class="download-intro">
+          <h2 data-i18n="downloadHeading">Download official signed APKs.</h2>
+          <p data-i18n="downloadSub">
+            Every build is signed with MoShare’s release key, ships with SHA-256 verification sums, and receives automatic in-app OTA updates from GitHub Releases.
+          </p>
+          <div class="release-meta mono">
+            <span id="release-tag">v2.0.3</span>
+            <span aria-hidden="true">•</span>
+            <span>CN=MoShare, L=Cairo, C=EG</span>
+            <span aria-hidden="true">•</span>
+            <span>Android 9+ (API 28–35)</span>
+          </div>
+        </div>
+
+        <div class="download-cards">
+          <article class="dl-card dl-card-recommended">
+            <div class="dl-card-head">
+              <div>
+                <h3 data-i18n="dlStdTitle">Standard Edition</h3>
+                <p class="dl-pkg mono">com.moshare.app</p>
+              </div>
+              <span class="dl-pill" data-i18n="dlRecommended">Recommended</span>
+            </div>
+            <p class="dl-desc" data-i18n="dlStdDesc">
+              100% Bank-Safe DEX verified. Full 5 GHz Direct Turbo, Phone Clone, Web Share, Quick Share, and APK/XAPK suite.
+            </p>
+            <div class="dl-actions">
+              <a class="btn btn-primary" id="dl-std-link" href="https://github.com/Mohamedredaaa/moshare-releases/releases/download/v2.0.3/MoShare-v2.0.3-standard.apk">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16" />
+                </svg>
+                <span id="dl-std-label" data-i18n="dlStdBtn">Download Standard APK</span>
+              </a>
+              <button type="button" class="btn btn-ghost mono sha-copy-btn" data-sha="68b9bd2680594ee76d135df19bdbca083c0d2258d073e35e35ef564b4f7bdaf8" id="sha-std-btn">
+                SHA-256: 68b9bd26…
+              </button>
+            </div>
+          </article>
+
+          <article class="dl-card">
+            <div class="dl-card-head">
+              <div>
+                <h3 data-i18n="dlShzTitle">Shizuku Edition</h3>
+                <p class="dl-pkg mono">com.moshare.app.shizuku</p>
+              </div>
+              <span class="dl-pill dl-pill-muted" data-i18n="dlPower">Power Users</span>
+            </div>
+            <p class="dl-desc" data-i18n="dlShzDesc">
+              Adds Shizuku-powered silent batch split-APK installation, direct /Android/data &amp; OBB transfer, and Home layout snapshots.
+            </p>
+            <div class="dl-actions">
+              <a class="btn btn-tonal" id="dl-shz-link" href="https://github.com/Mohamedredaaa/moshare-releases/releases/download/v2.0.3/MoShare-v2.0.3-shizuku.apk">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16" />
+                </svg>
+                <span id="dl-shz-label" data-i18n="dlShzBtn">Download Shizuku APK</span>
+              </a>
+              <button type="button" class="btn btn-ghost mono sha-copy-btn" data-sha="3bf48e0acbfeee0f88120c7399843bd88d62c8c5794e234073b1344512e0f553" id="sha-shz-btn">
+                SHA-256: 3bf48e0a…
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>MoShare</strong>
+        <span data-i18n="footerTag">Built with Kotlin, Jetpack Compose &amp; Material 3 by Mohamed Reda.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Mohamedredaaa/moshare-releases/releases" target="_blank" rel="noopener noreferrer" data-i18n="footerReleases">All Releases</a>
+        <a href="https://github.com/Mohamedredaaa/moshare-releases" target="_blank" rel="noopener noreferrer" data-i18n="footerRepo">GitHub Repository</a>
+        <a href="https://github.com/Mohamedredaaa" target="_blank" rel="noopener noreferrer">@Mohamedredaaa</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE ACCESSIBLE LIGHTBOX DIALOG WITH LIGHT-DISMISS (closedby="any" + Safari fallback) -->
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-caption">
+    <div class="lightbox-surface">
+      <div class="lightbox-bar">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <form method="dialog">
+          <button type="submit" class="icon-pill icon-only" aria-label="Close preview">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </form>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
