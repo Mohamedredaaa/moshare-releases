@@ -1,0 +1,28 @@
+# MoShare
+
+> Native Android P2P file transfer, full Phone Clone, PC & iPhone Web Share, Quick Share interop, and Universal APK/XAPK suite — engineered in Kotlin & Jetpack Compose with 5 GHz Direct Zero-Copy Turbo and 100% Bank-Safe DEX isolation.
+
+## Canonical Links
+- Official Showcase: https://mohamedredaaa.github.io/moshare-releases/
+- Latest Signed Releases (APK + SHA256SUMS): https://github.com/Mohamedredaaa/moshare-releases/releases/latest
+- Public Releases Repository: https://github.com/Mohamedredaaa/moshare-releases
+- Author: Mohamed Reda (https://github.com/Mohamedredaaa)
+
+## Verified Facts & Hardware Benchmarks
+- Current version: v2.0.3 (Android 9–15 / API 28–35)
+- Measured 5 GHz Direct Turbo speed: 28.7 MB/s peak / 26.6 MB/s average (80 MB in 3s, bit-exact SHA-256 verified between HONOR 70 Android 14 and HUAWEI BTK-AL09 Android 12)
+- Supported transports: USB-C Direct (40–90+ MB/s), 5 GHz Personal Hotspot (35–80+ MB/s), 5 GHz Direct Turbo P2P (28.7 MB/s live), Wi-Fi Aware NAN 5 GHz (25–60 MB/s), Same Wi-Fi 5 GHz TLS 1.3 (25–55 MB/s), PC & iPhone Web Share (20–50 MB/s), LocalOnlyHotspot fallback
+- Parallel streams: Configurable Auto, 1x (one-by-one), 2x, 4x, 6x, 8x
+- Integrity: Mandatory CRC32C on every APK/split, SQLite resumable checkpoints with tail SHA-256, and `isPartialRetry` split protection
+- Security: TLS 1.3 certificate-pinned control plane, constant-time 6-digit PIN/token auth, zero ads, zero trackers, zero cloud servers
+- Bank-Safe isolation: `standard` flavor (`com.moshare.app`) strips all Shizuku, SMS, Call Log, Contacts, Calendar, and SystemSettings migrators at compile time (`BANK_SAFE_HITS=0` verified across all `classes*.dex`)
+- Automated tests: 241 passing unit tests (118 Standard + 123 Shizuku)
+- Languages: Native English (LTR) and Arabic (RTL) with automated string parity tests
+
+## Two Official Signed Editions
+1. **Standard Edition (`com.moshare.app`) — Recommended:** 100% Bank-Safe DEX verified. Includes 5 GHz Direct Turbo, Phone Clone, PC & iPhone Web Share, Quick Share interop, and Universal APK/XAPK/APKS/APKM Extractor & Installer.
+2. **Shizuku Edition (`com.moshare.app.shizuku`) — Power Users:** Adds Shizuku-accelerated silent batch split-APK installation, `/Android/data` & OBB transfer, and Home screen layout snapshots.
+
+## Release Signature
+- Certificate DN: `CN=MoShare, OU=Mobile, O=MoShare, L=Cairo, C=EG`
+- Every release ships with `SHA256SUMS.txt` and supports verified in-app OTA updates from GitHub Releases.
