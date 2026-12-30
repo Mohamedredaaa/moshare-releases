@@ -64,7 +64,7 @@
         'Native Kotlin & Jetpack Compose P2P file transfer, full Android Phone Clone, PC & iPhone Web Share, and Universal APK/XAPK tools — engineered with Zero-Copy TCP and 100% Bank-Safe DEX isolation.',
       heroCtaPrimary: 'Download Signed APK',
       heroCtaSecondary: 'See Live Benchmarks',
-      proofSpeedLabel: 'Measured 5 GHz Direct',
+      proofSpeedLabel: 'Peak 5 GHz Direct (2.01 GB / 30s)',
       proofDexLabel: 'Standard Bank-Safe DEX',
       proofTestsLabel: 'Verified Unit Tests',
       tabHomeDark: 'Dark Home',
@@ -86,7 +86,7 @@
       planeDataDesc:
         'Bound strictly to the private Direct interface with an ephemeral 256-bit token, configurable 1×–8× streams, and mandatory CRC32C on every APK split.',
       hwProofText:
-        'Hardware verified: Honor 70 (Android 14) ↔ Huawei BTK-AL09 (Android 12) • 80 MB in 3s • Bit-exact SHA-256.',
+        'Hardware verified: 2.01 GB (16 items) in 30s • 67.8 MB/s avg • 95.0 MB/s peak • Direct 5 GHz Wi-Fi 6 • Zero Router.',
       galleryHeading: 'Every workflow, captured live on v2.0.3.',
       gallerySub:
         'Click any screen to inspect full-resolution Material 3 Expressive craft, stripped of redundant copy and cluttered modals.',
@@ -180,7 +180,7 @@
         'تطبيق أندرويد أصلي بـ Kotlin و Jetpack Compose للنقل المباشر فائق السرعة، واستنساخ الهاتف الكامل، ومشاركة الويب للكمبيوتر والآيفون، وأدوات APK/XAPK — بمحرك Zero-Copy وعزل Bank-Safe 100%.',
       heroCtaPrimary: 'تحميل النسخة الرسمية',
       heroCtaSecondary: 'شاهد قياسات السرعة',
-      proofSpeedLabel: 'سرعة 5 GHz المقاسة فعلياً',
+      proofSpeedLabel: 'ذروة 5 GHz مباشر (2.01 GB في 30 ث)',
       proofDexLabel: 'فحص أمان البنوك (DEX)',
       proofTestsLabel: 'اختبارات الوحدات الناجحة',
       tabHomeDark: 'داكن',
@@ -202,7 +202,7 @@
       planeDataDesc:
         'مربوطة حصرياً بشبكة الاتصال المباشر برمز 256-bit مؤقت، مع اختيار المسارات 1×–8× وفحص CRC32C إلزامي لكل APK.',
       hwProofText:
-        'قياس فعلي بين Honor 70 (أندرويد 14) و Huawei BTK-AL09 (أندرويد 12) • 80 MB في 3 ثوانٍ • تطابق SHA-256 كامل.',
+        'قياس فعلي: 2.01 GB (16 ملفاً) في 30 ثانية • متوسط 67.8 MB/s • ذروة 95.0 MB/s • Direct 5 GHz Wi-Fi 6 بدون راوتر.',
       galleryHeading: 'كل شاشات الإصدار v2.0.3 مصوّرة من التطبيق الحقيقي.',
       gallerySub:
         'اضغط على أي شاشة لتكبيرها بدقة كاملة واستعراض بساطة الواجهة بدون نصوص مكررة أو تعقيد.',
@@ -362,6 +362,14 @@
    * ---------------------------------------------------------------------- */
   const TRANSPORTS = [
     {
+      nameEn: '5 GHz Direct Turbo (Wi-Fi 6 • 4 Streams)',
+      nameAr: 'نقل مباشر 5 GHz تيربو (Wi-Fi 6 • 4 مسارات)',
+      mbps: 67.8,
+      range: '95.0 peak / 67.8 avg MB/s',
+      noRouter: true,
+      measured: true,
+    },
+    {
       nameEn: 'USB-C Direct (Tethering / RNDIS)',
       nameAr: 'كابل USB-C مباشر',
       mbps: 65,
@@ -376,14 +384,6 @@
       range: '35–80+ MB/s',
       noRouter: true,
       measured: false,
-    },
-    {
-      nameEn: '5 GHz Direct Turbo (P2P 5200 MHz)',
-      nameAr: 'نقل مباشر 5 GHz تيربو (5200 MHz)',
-      mbps: 26.6,
-      range: '28.7 peak / 26.6 avg MB/s',
-      noRouter: true,
-      measured: true,
     },
     {
       nameEn: 'Wi-Fi Aware (NAN 5 GHz)',
@@ -441,7 +441,7 @@
     const sizeMb = Number(payloadSlider.value) || 2000;
     if (payloadOutput) payloadOutput.textContent = formatPayload(sizeMb);
     const dict = I18N[currentLang];
-    const maxMbps = 65;
+    const maxMbps = 68;
 
     barsHost.innerHTML = '';
     TRANSPORTS.forEach((t) => {

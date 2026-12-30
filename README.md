@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 <img src="docs/assets/moshare-hero-banner.png" alt="MoShare — Zero-Router 5 GHz Android Transfer & Phone Clone" width="100%" />
 
@@ -98,7 +98,7 @@ It combines a custom **Zero-Copy 5 GHz Direct Turbo** data plane, **TLS 1.3 cert
 
 ## Core Engineering Strengths
 
-### 1. High-Throughput Hybrid Transfer Engine (`28.7 MB/s` Measured Live)
+### 1. High-Throughput Hybrid Transfer Engine (`95.0 MB/s` Peak / `67.8 MB/s` Avg Measured Live)
 - **Zero-Copy Turbo Data Plane:** On private Direct Hotspot/P2P links, streams large payloads via kernel-level `FileChannel.transferTo` (`sendfile`) over an ephemeral 256-bit token-authenticated data socket bound strictly to the private interface (never `0.0.0.0`).
 - **Adaptive Hardware Profiling & Configurable Parallelism:** Probes CPU cores, RAM, Android API, and Wi-Fi link speed (`2.4 / 5 / 6 GHz`, Wi-Fi 6) to negotiate optimal TCP buffers and worker pools — with manual override in **Send → Tune** (`Auto`, **`1×` strict file-by-file / app-by-app**, `2×`, `4×`, `6×`, `8×`).
 - **End-to-End Integrity & Resumable Checkpoints:** Hardware/slicing-by-8 **CRC32C** verification (mandatory on every APK & split), SQLite resumable checkpoints with tail SHA-256 verification, per-package synchronized stale-split cleanup, and `isPartialRetry` protocol protection so retrying a failed split never wipes previously delivered splits.
@@ -139,13 +139,13 @@ Many migration apps trigger banking app root/accessibility/privileged-service wa
 
 ## Transport Modes & Verified Benchmarks
 
-Real-world hardware benchmarks measured between **HONOR 70 (`FNE-NX9`, Android 14)** and **HUAWEI MatePad (`BTK-AL09`, Android 12)** using an `80.0 MB` payload with bit-exact SHA-256 verification (`b20afaac...4ba3161`):
+Real-world hardware benchmarks measured live on **Direct 5 GHz Wi-Fi 6 (Zero Router)** transferring **`2.01 GB` (16 items) in `30s`** (`67.8 MB/s` avg, `95.0 MB/s` peak, Auto-Optimized 4 streams • 256 KB buffer):
 
 | Transport Mode | Router Needed? | Measured / Typical Speed | Best For |
 | :--- | :---: | :--- | :--- |
 | **USB-C Direct (Tethering / RNDIS)** | No | **~40–90+ MB/s** | Wired bulk Phone Clone (100+ GB) |
 | **5 GHz Personal Hotspot** | No | **~35–80+ MB/s** | Maximum wireless 80 MHz channel |
-| **5 GHz Direct Turbo (P2P `5200 MHz`)** | No | **Live: `28.7 MB/s` peak / `26.6 MB/s` avg** (`80 MB` in `3s`) | Fastest automatic zero-router link |
+| **5 GHz Direct Turbo (Wi-Fi 6 • 4 Streams)** | No | **Live: `95.0 MB/s` peak / `67.8 MB/s` avg** (`2.01 GB` in `30s`) | Fastest automatic zero-router link |
 | **Wi-Fi Aware (NAN 5 GHz)** | No | **~25–60 MB/s** | Direct 5 GHz while keeping internet active |
 | **Same Wi-Fi (5 GHz Router, TLS 1.3)** | Yes | **~25–55 MB/s** *(4–10 MB/s on 2.4 GHz)* | Trusted router transfers & Quick Share |
 | **PC & iPhone Web Share (HTTP)** | Optional | **~20–50 MB/s** *(on 5 GHz)* | Cross-platform browser sharing (no app) |
