@@ -113,9 +113,9 @@
       shotRtlTitle: 'Full Arabic & English Support',
       shotRtlDesc:
         'Switch between English and Arabic in one tap with a clean, natural layout made for both languages.',
-      strengthsHeading: 'How MoShare compares to popular apps.',
+      strengthsHeading: 'Why people switch to MoShare.',
       strengthsSub:
-        'All the speed of direct 5 GHz transfers — without ads, cloud uploads, or missing features.',
+        'Everything you wish SHAREit did — 2 GB in 30 seconds, zero ads, works with iPhone & PC, and never blocks your banking apps.',
       cmpFeature: 'Feature',
       cmpAds: 'Ads & pop-ups',
       cmpZeroAds: 'Zero Ads',
@@ -244,9 +244,9 @@
       shotRtlTitle: 'دعم كامل للعربية والإنجليزية',
       shotRtlDesc:
         'بدّل بين العربية والإنجليزية بضغطة واحدة بتصميم مريح ومضبوط تماماً للغتين.',
-      strengthsHeading: 'مقارنة MoShare مع أشهر تطبيقات النقل.',
+      strengthsHeading: 'ليه الكل بيحوّل لـ MoShare؟',
       strengthsSub:
-        'أقصى سرعة نقل مباشر بدون راوتر — وبدون إعلانات أو قيود أو ميزات ناقصة.',
+        'كل اللي كنت بتتمناه في تطبيقات النقل: 2 جيجا في 30 ثانية، بدون ولا إعلان، يشتغل مع الآيفون والكمبيوتر، وآمن 100% على تطبيقات البنوك.',
       cmpFeature: 'الميزة',
       cmpAds: 'الإعلانات والنوافذ المنبثقة',
       cmpZeroAds: '0 إعلانات',
