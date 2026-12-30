@@ -1085,7 +1085,8 @@ input[type="range"] {
 .th-sub { display: block; font-size: 0.76rem; color: var(--ink-muted); margin-top: 2px; font-weight: 500; }
 
 .badge-yes,
-.badge-neutral {
+.badge-neutral,
+.badge-no {
   display: inline-flex;
   align-items: center;
   padding: 4px 11px;
@@ -1103,6 +1104,18 @@ input[type="range"] {
 .badge-neutral {
   background: var(--surface-raised);
   color: var(--ink-secondary);
+}
+
+.badge-no {
+  background: var(--terracotta-container);
+  color: var(--on-terracotta-container);
+}
+
+.compare-table .col-moshare {
+  background: color-mix(in srgb, var(--accent-container) 26%, transparent);
+}
+.compare-table thead .col-moshare {
+  color: var(--accent);
 }
 
 /* ==========================================================================

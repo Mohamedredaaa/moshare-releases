@@ -136,7 +136,7 @@
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="#speed" data-i18n="navSpeed">Speed</a>
         <a href="#walkthrough" data-i18n="navScreens">Screens</a>
-        <a href="#strengths" data-i18n="navStrengths">Why MoShare</a>
+        <a href="#strengths" data-i18n="navStrengths">Compare</a>
         <a href="#editions" data-i18n="navEditions">Editions</a>
         <a href="#download" data-i18n="navDownload">Download</a>
       </nav>
@@ -435,97 +435,79 @@
       </div>
     </section>
 
-    <!-- CORE ENGINEERING STRENGTHS: ASYMMETRIC EDITORIAL LAYOUT -->
+    <!-- APP COMPARISON TABLE -->
     <section class="section section-tinted" id="strengths">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="strengthsHeading">Built for everyday peace of mind.</h2>
+          <h2 data-i18n="strengthsHeading">How MoShare compares to popular apps.</h2>
           <p data-i18n="strengthsSub">
-            Fast transfers shouldn’t cost you your privacy, block your banking apps, or leave broken files behind.
+            All the speed of direct 5 GHz transfers — without ads, cloud uploads, or missing features.
           </p>
         </div>
 
-        <div class="editorial-rows">
-          <article class="editorial-row">
-            <div class="editorial-lead">
-              <h3 data-i18n="str1Title">100% Safe with Banking Apps</h3>
-              <p data-i18n="str1Body">
-                Many transfer apps trigger security warnings in banking apps because they request intrusive permissions. MoShare’s Standard edition removes all sensitive permissions completely — so your banking apps keep working normally with zero conflicts.
-              </p>
-            </div>
-            <div class="editorial-detail stat-list">
-              <div class="stat-line">
-                <span data-i18n="str1Fact1Label">Ads &amp; trackers</span>
-                <strong class="mono" data-i18n="str1Fact1Val">None (0)</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str1Fact2Label">Internet required</span>
-                <strong class="mono" data-i18n="str1Fact2Val">100% Offline</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str1Fact3Label">Banking app conflicts</span>
-                <strong class="mono" data-i18n="str1Fact3Val">Verified Safe</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str1Fact4Label">Official signature</span>
-                <strong class="mono">CN=MoShare</strong>
-              </div>
-            </div>
-          </article>
-
-          <article class="editorial-row">
-            <div class="editorial-lead">
-              <h3 data-i18n="str2Title">Apps arrive complete &amp; ready to install</h3>
-              <p data-i18n="str2Body">
-                Modern Android apps and games are split across multiple files. MoShare transfers every piece together, verifies it automatically so nothing arrives corrupted, resumes automatically if disconnected, and saves everything neatly in your Downloads folder.
-              </p>
-            </div>
-            <div class="editorial-detail stat-list">
-              <div class="stat-line">
-                <span data-i18n="str2Fact1Label">File verification</span>
-                <strong class="mono" data-i18n="str2Fact1Val">Automatic Check</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str2Fact2Label">Speed modes</span>
-                <strong class="mono">Auto • 1× – 8×</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str2Fact3Label">If disconnected</span>
-                <strong class="mono" data-i18n="str2Fact3Val">Auto-Resume</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str2Fact4Label">Saved location</span>
-                <strong class="mono">Download/MoShare/</strong>
-              </div>
-            </div>
-          </article>
-
-          <article class="editorial-row">
-            <div class="editorial-lead">
-              <h3 data-i18n="str3Title">Works with Android, PC, Mac &amp; iPhone</h3>
-              <p data-i18n="str3Body">
-                Send files to any computer or iPhone through its built-in web browser without installing a single app, or share directly with nearby Android and Windows devices via Quick Share. Runs smoothly on both older and newer phones.
-              </p>
-            </div>
-            <div class="editorial-detail stat-list">
-              <div class="stat-line">
-                <span data-i18n="str3Fact1Label">Android support</span>
-                <strong class="mono">Android 9 – 15</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str3Fact2Label">PC &amp; iPhone</span>
-                <strong class="mono" data-i18n="str3Fact2Val">Any Browser</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str3Fact3Label">Package formats</span>
-                <strong class="mono">.apk .xapk .apks .apkm</strong>
-              </div>
-              <div class="stat-line">
-                <span data-i18n="str3Fact4Label">Languages</span>
-                <strong class="mono" data-i18n="str3Fact4Val">English &amp; Arabic RTL</strong>
-              </div>
-            </div>
-          </article>
+        <div class="table-wrap">
+          <table class="editions-table compare-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="cmpFeature">Feature</th>
+                <th scope="col" class="col-moshare">MoShare</th>
+                <th scope="col">SHAREit</th>
+                <th scope="col">Quick Share</th>
+                <th scope="col">LocalSend</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="cmpAds">Ads &amp; pop-ups</td>
+                <td class="col-moshare" data-col-label="MoShare"><span class="badge-yes" data-i18n="cmpZeroAds">Zero Ads</span></td>
+                <td data-col-label="SHAREit"><span class="badge-no" data-i18n="cmpHeavyAds">Heavy Ads</span></td>
+                <td data-col-label="Quick Share"><span class="badge-neutral" data-i18n="cmpNoAds">No Ads</span></td>
+                <td data-col-label="LocalSend"><span class="badge-neutral" data-i18n="cmpNoAds">No Ads</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpNoRouter">Works without Wi-Fi router (5 GHz Direct)</td>
+                <td class="col-moshare" data-col-label="MoShare"><span class="badge-yes" data-i18n="cmpDirectPeak">Yes • 95 MB/s peak</span></td>
+                <td data-col-label="SHAREit"><span class="badge-neutral" data-i18n="cmpYes">Yes</span></td>
+                <td data-col-label="Quick Share"><span class="badge-neutral" data-i18n="cmpYes">Yes</span></td>
+                <td data-col-label="LocalSend"><span class="badge-no" data-i18n="cmpNeedsWifi">Needs Wi-Fi</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpClone">Full Phone Clone &amp; Split APKs</td>
+                <td class="col-moshare" data-col-label="MoShare"><span class="badge-yes" data-i18n="cmpFullClone">Full Clone + Splits</span></td>
+                <td data-col-label="SHAREit"><span class="badge-neutral" data-i18n="cmpBasic">Basic</span></td>
+                <td data-col-label="Quick Share"><span class="badge-no" data-i18n="cmpNo">No</span></td>
+                <td data-col-label="LocalSend"><span class="badge-no" data-i18n="cmpNo">No</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpBrowser">PC &amp; iPhone without installing an app</td>
+                <td class="col-moshare" data-col-label="MoShare"><span class="badge-yes" data-i18n="cmpAnyBrowser">Any Browser</span></td>
+                <td data-col-label="SHAREit"><span class="badge-no" data-i18n="cmpAppNeeded">App Needed</span></td>
+                <td data-col-label="Quick Share"><span class="badge-no" data-i18n="cmpNoIphone">No iPhone</span></td>
+                <td data-col-label="LocalSend"><span class="badge-no" data-i18n="cmpAppNeeded">App Needed</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpApk">APK / XAPK Extractor &amp; Installer</td>
+                <td class="col-moshare" data-col-label="MoShare"><span class="badge-yes" data-i18n="cmpBuiltIn">Built-in</span></td>
+                <td data-col-label="SHAREit"><span class="badge-no" data-i18n="cmpNo">No</span></td>
+                <td data-col-label="Quick Share"><span class="badge-no" data-i18n="cmpNo">No</span></td>
+                <td data-col-label="LocalSend"><span class="badge-no" data-i18n="cmpNo">No</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpBank">Safe with banking apps</td>
+                <td class="col-moshare" data-col-label="MoShare"><span class="badge-yes" data-i18n="cmpBankVerified">100% Safe</span></td>
+                <td data-col-label="SHAREit"><span class="badge-no" data-i18n="cmpHeavyPerms">Heavy Permissions</span></td>
+                <td data-col-label="Quick Share"><span class="badge-neutral" data-i18n="cmpSystem">Built-in</span></td>
+                <td data-col-label="LocalSend"><span class="badge-neutral" data-i18n="cmpYes">Yes</span></td>
+              </tr>
+              <tr>
+                <td data-i18n="cmpResume">Auto-resume &amp; 1×–8× speed control</td>
+                <td class="col-moshare" data-col-label="MoShare"><span class="badge-yes" data-i18n="cmpAutoStreams">Yes • 1× to 8×</span></td>
+                <td data-col-label="SHAREit"><span class="badge-neutral" data-i18n="cmpLimited">Limited</span></td>
+                <td data-col-label="Quick Share"><span class="badge-neutral" data-i18n="cmpBasic">Basic</span></td>
+                <td data-col-label="LocalSend"><span class="badge-neutral" data-i18n="cmpBasic">Basic</span></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
