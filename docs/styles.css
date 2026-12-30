@@ -1246,30 +1246,35 @@ input[type="range"] {
 
 .footer-socials {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 14px;
 }
 
-.social-icon-btn {
+.social-pill-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 15px;
+  border-radius: var(--radius-pill);
   border: 1px solid var(--outline);
   background: var(--surface);
   color: var(--ink-secondary);
+  font-size: 0.86rem;
+  font-weight: 600;
+  white-space: nowrap;
   text-decoration: none;
   transition: background-color 180ms var(--ease-expo), color 180ms var(--ease-expo), border-color 180ms var(--ease-expo), transform 180ms var(--ease-expo);
 }
-.social-icon-btn:hover {
+.social-pill-btn:hover {
   background: var(--accent-container);
   color: var(--on-accent-container);
   border-color: color-mix(in srgb, var(--accent) 40%, var(--outline));
   transform: translateY(-2px);
 }
-.social-icon-btn:active {
+.social-pill-btn:active {
   transform: scale(0.96);
 }
 
