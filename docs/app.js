@@ -85,8 +85,10 @@
       planeDataTitle: 'Zero-Copy Direct Data Plane',
       planeDataDesc:
         'Bound strictly to the private Direct interface with an ephemeral 256-bit token, configurable 1×–8× streams, and mandatory CRC32C on every APK split.',
+      hwProofTitle: 'Live Hardware Proof',
       hwProofText:
-        'Hardware verified: 2.01 GB (16 items) in 30s • 67.8 MB/s avg • 95.0 MB/s peak • Direct 5 GHz Wi-Fi 6 • Zero Router.',
+        '2.01 GB (16 items) in 30s • 67.8 MB/s avg • 95.0 MB/s peak • Direct 5 GHz Wi-Fi 6 • Zero Router.',
+      hwProofCta: 'Tap to inspect screenshot ↗',
       galleryHeading: 'Every workflow, captured live on v2.0.3.',
       gallerySub:
         'Click any screen to inspect full-resolution Material 3 Expressive craft, stripped of redundant copy and cluttered modals.',
@@ -201,8 +203,10 @@
       planeDataTitle: 'قناة بيانات Zero-Copy مباشرة',
       planeDataDesc:
         'مربوطة حصرياً بشبكة الاتصال المباشر برمز 256-bit مؤقت، مع اختيار المسارات 1×–8× وفحص CRC32C إلزامي لكل APK.',
+      hwProofTitle: 'إثبات القياس الفعلي',
       hwProofText:
-        'قياس فعلي: 2.01 GB (16 ملفاً) في 30 ثانية • متوسط 67.8 MB/s • ذروة 95.0 MB/s • Direct 5 GHz Wi-Fi 6 بدون راوتر.',
+        '2.01 GB (16 ملفاً) في 30 ثانية • متوسط 67.8 MB/s • ذروة 95.0 MB/s • Direct 5 GHz Wi-Fi 6 بدون راوتر.',
+      hwProofCta: 'اضغط لتكبير لقطة الشاشة ↗',
       galleryHeading: 'كل شاشات الإصدار v2.0.3 مصوّرة من التطبيق الحقيقي.',
       gallerySub:
         'اضغط على أي شاشة لتكبيرها بدقة كاملة واستعراض بساطة الواجهة بدون نصوص مكررة أو تعقيد.',
