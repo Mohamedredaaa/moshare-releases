@@ -134,9 +134,9 @@
       </a>
 
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#speed" data-i18n="navSpeed">Speed Engine</a>
+        <a href="#speed" data-i18n="navSpeed">Speed</a>
         <a href="#walkthrough" data-i18n="navScreens">Screens</a>
-        <a href="#strengths" data-i18n="navStrengths">Engineering</a>
+        <a href="#strengths" data-i18n="navStrengths">Why MoShare</a>
         <a href="#editions" data-i18n="navEditions">Editions</a>
         <a href="#download" data-i18n="navDownload">Download</a>
       </nav>
@@ -171,9 +171,9 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h1 class="hero-title" data-i18n="heroTitle">Transfer at 5 GHz.<br />Zero router. Zero trackers.</h1>
+          <h1 class="hero-title" data-i18n="heroTitle">Move gigabytes in seconds.<br />No Wi-Fi. No ads.</h1>
           <p class="hero-lead" data-i18n="heroLead">
-            Native Kotlin &amp; Jetpack Compose P2P file transfer, full Android Phone Clone, PC &amp; iPhone Web Share, and Universal APK/XAPK tools — engineered with Zero-Copy TCP and 100% Bank-Safe DEX isolation.
+            Send apps, photos, videos, and entire phones over direct 5 GHz Wi-Fi — or share with any PC or iPhone through the browser. 100% offline, private, and safe with your banking apps.
           </p>
 
           <div class="hero-cta-row">
@@ -181,23 +181,23 @@
               <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16" />
               </svg>
-              <span data-i18n="heroCtaPrimary">Download Signed APK</span>
+              <span data-i18n="heroCtaPrimary">Download Free APK</span>
             </a>
-            <a class="btn btn-tonal btn-lg" href="#speed" data-i18n="heroCtaSecondary">See Live Benchmarks</a>
+            <a class="btn btn-tonal btn-lg" href="#speed" data-i18n="heroCtaSecondary">Test Transfer Speed</a>
           </div>
 
-          <dl class="proof-strip" aria-label="Verified engineering facts">
+          <dl class="proof-strip" aria-label="Key highlights">
             <div class="proof-item">
-              <dt data-i18n="proofSpeedLabel">Peak 5 GHz Direct (2.01 GB / 30s)</dt>
+              <dt data-i18n="proofSpeedLabel">Peak speed (2.01 GB in 30s)</dt>
               <dd class="mono">95.0 MB/s</dd>
             </div>
             <div class="proof-item">
-              <dt data-i18n="proofDexLabel">Standard Bank-Safe DEX</dt>
-              <dd class="mono">0 Hits</dd>
+              <dt data-i18n="proofDexLabel">Offline &amp; Bank-Safe</dt>
+              <dd class="mono" data-i18n="proofAdsValue">0 Ads</dd>
             </div>
             <div class="proof-item">
-              <dt data-i18n="proofTestsLabel">Verified Unit Tests</dt>
-              <dd class="mono">241 / 241</dd>
+              <dt data-i18n="proofTestsLabel">Old &amp; new phones</dt>
+              <dd class="mono">Android 9–15</dd>
             </div>
           </dl>
         </div>
@@ -263,9 +263,9 @@
     <section class="pine-band" id="speed">
       <div class="container">
         <div class="section-head section-head-on-dark">
-          <h2 data-i18n="speedHeading">Built for peak physical throughput, not router bottlenecks.</h2>
+          <h2 data-i18n="speedHeading">See how fast your files move.</h2>
           <p data-i18n="speedSub">
-            Select a transfer path and payload size to compare real-world hardware measurements and protocol behavior across every transport MoShare orchestrates automatically.
+            Slide to pick a file size and compare real transfer times — from direct phone-to-phone 5 GHz to USB cable and browser sharing.
           </p>
         </div>
 
@@ -290,20 +290,20 @@
             </div>
           </div>
 
-          <aside class="engine-blueprint" aria-label="Split control and data plane architecture">
-            <h3 data-i18n="blueprintTitle">Split Control &amp; Data Plane</h3>
+          <aside class="engine-blueprint" aria-label="How MoShare stays fast and private">
+            <h3 data-i18n="blueprintTitle">Fast &amp; private by design</h3>
             <p class="blueprint-note" data-i18n="blueprintSub">
-              Every transfer separates cryptographic trust from raw wire velocity.
+              Your files move directly between your devices — never through the internet.
             </p>
 
             <div class="plane-stack">
               <div class="plane-block">
                 <div class="plane-top">
-                  <span class="plane-tag mono">TLS 1.3</span>
-                  <strong data-i18n="planeControlTitle">Pinned Control Channel</strong>
+                  <span class="plane-tag mono" data-i18n="planeControlTag">Private</span>
+                  <strong data-i18n="planeControlTitle">Protected Pairing</strong>
                 </div>
                 <p data-i18n="planeControlDesc">
-                  Ephemeral X.509 certificate pinning, constant-time 6-digit PIN/token auth, adaptive hardware profiling, and SQLite resume checkpoints.
+                  Pair in seconds with a QR code or 6-digit PIN. Every connection is encrypted and requires your approval before anything is received.
                 </p>
               </div>
 
@@ -315,11 +315,11 @@
 
               <div class="plane-block plane-block-turbo">
                 <div class="plane-top">
-                  <span class="plane-tag mono">sendfile()</span>
-                  <strong data-i18n="planeDataTitle">Zero-Copy Direct Data Plane</strong>
+                  <span class="plane-tag mono" data-i18n="planeDataTag">5 GHz Direct</span>
+                  <strong data-i18n="planeDataTitle">Full-Speed Direct Link</strong>
                 </div>
                 <p data-i18n="planeDataDesc">
-                  Bound strictly to the private Direct interface with an ephemeral 256-bit token, configurable 1×–8× streams, and mandatory CRC32C on every APK split.
+                  Sends multiple files at once (or one by one if you prefer), checks every app automatically, and resumes right where it left off if interrupted.
                 </p>
               </div>
             </div>
@@ -347,9 +347,9 @@
     <section class="section" id="walkthrough">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="galleryHeading">Every workflow, captured live on v2.0.3.</h2>
+          <h2 data-i18n="galleryHeading">Simple screens. Everything where you expect it.</h2>
           <p data-i18n="gallerySub">
-            Click any screen to inspect full-resolution Material 3 Expressive craft, stripped of redundant copy and cluttered modals.
+            Tap any screen to view it full-size — designed to be fast, clean, and free of pop-ups or clutter.
           </p>
         </div>
 
@@ -439,56 +439,62 @@
     <section class="section section-tinted" id="strengths">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="strengthsHeading">Engineered like infrastructure, not a disposable utility.</h2>
+          <h2 data-i18n="strengthsHeading">Built for everyday peace of mind.</h2>
           <p data-i18n="strengthsSub">
-            38,319 lines of modular Kotlin across 15 packages, audited by multi-model adversarial security review and backed by 241 passing automated unit tests.
+            Fast transfers shouldn’t cost you your privacy, block your banking apps, or leave broken files behind.
           </p>
         </div>
 
         <div class="editorial-rows">
           <article class="editorial-row">
             <div class="editorial-lead">
-              <h3 data-i18n="str1Title">Compile-time Bank-Safe isolation</h3>
+              <h3 data-i18n="str1Title">100% Safe with Banking Apps</h3>
               <p data-i18n="str1Body">
-                Banking apps aggressively block devices running accessibility, SMS, Call Log, or Shizuku hooks. MoShare splits into two dedicated Gradle flavors: the standard APK compiles out every privileged API and migrator at build time, verified on every release by scanning every classes*.dex binary (BANK_SAFE_HITS=0).
+                Many transfer apps trigger security warnings in banking apps because they request intrusive permissions. MoShare’s Standard edition removes all sensitive permissions completely — so your banking apps keep working normally with zero conflicts.
               </p>
             </div>
-            <div class="editorial-detail mono-panel" aria-label="Bank-Safe DEX verification snippet">
-              <div class="mono-panel-bar">
-                <span>DEX Verification</span>
-                <span class="status-ok">PASS</span>
+            <div class="editorial-detail stat-list">
+              <div class="stat-line">
+                <span data-i18n="str1Fact1Label">Ads &amp; trackers</span>
+                <strong class="mono" data-i18n="str1Fact1Val">None (0)</strong>
               </div>
-              <pre><code>flavor:    standard (com.moshare.app)
-signer:    CN=MoShare, OU=Mobile, L=Cairo, C=EG
-checked:   rikka/shizuku, IMoSharePrivilegedService,
-           SmsMigrator, CallLogMigrator, ContactsMigrator,
-           CalendarMigrator, SystemSettingsMigrator
-result:    BANK_SAFE_HITS=0</code></pre>
+              <div class="stat-line">
+                <span data-i18n="str1Fact2Label">Internet required</span>
+                <strong class="mono" data-i18n="str1Fact2Val">100% Offline</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str1Fact3Label">Banking app conflicts</span>
+                <strong class="mono" data-i18n="str1Fact3Val">Verified Safe</strong>
+              </div>
+              <div class="stat-line">
+                <span data-i18n="str1Fact4Label">Official signature</span>
+                <strong class="mono">CN=MoShare</strong>
+              </div>
             </div>
           </article>
 
           <article class="editorial-row">
             <div class="editorial-lead">
-              <h3 data-i18n="str2Title">Zero corrupt APKs, even on parallel retries</h3>
+              <h3 data-i18n="str2Title">Apps arrive complete &amp; ready to install</h3>
               <p data-i18n="str2Body">
-                Every APK and split bundle enforces hardware/slicing-by-8 CRC32C checks, per-package synchronized stale-split cleanup so old versionCode leftovers never break PackageInstaller, and a dedicated isPartialRetry control flag so retrying a single failed split preserves already-received base.apk and sibling splits.
+                Modern Android apps and games are split across multiple files. MoShare transfers every piece together, verifies it automatically so nothing arrives corrupted, resumes automatically if disconnected, and saves everything neatly in your Downloads folder.
               </p>
             </div>
             <div class="editorial-detail stat-list">
               <div class="stat-line">
-                <span data-i18n="str2Fact1Label">Integrity checksum</span>
-                <strong class="mono">Mandatory CRC32C</strong>
+                <span data-i18n="str2Fact1Label">File verification</span>
+                <strong class="mono" data-i18n="str2Fact1Val">Automatic Check</strong>
               </div>
               <div class="stat-line">
-                <span data-i18n="str2Fact2Label">Stream modes</span>
-                <strong class="mono">Auto • 1× • 2× • 4× • 6× • 8×</strong>
+                <span data-i18n="str2Fact2Label">Speed modes</span>
+                <strong class="mono">Auto • 1× – 8×</strong>
               </div>
               <div class="stat-line">
-                <span data-i18n="str2Fact3Label">Interrupted resume</span>
-                <strong class="mono">SQLite + Tail SHA-256</strong>
+                <span data-i18n="str2Fact3Label">If disconnected</span>
+                <strong class="mono" data-i18n="str2Fact3Val">Auto-Resume</strong>
               </div>
               <div class="stat-line">
-                <span data-i18n="str2Fact4Label">Public folder layout</span>
+                <span data-i18n="str2Fact4Label">Saved location</span>
                 <strong class="mono">Download/MoShare/</strong>
               </div>
             </div>
@@ -496,27 +502,27 @@ result:    BANK_SAFE_HITS=0</code></pre>
 
           <article class="editorial-row">
             <div class="editorial-lead">
-              <h3 data-i18n="str3Title">Hardened Omni-Connect &amp; Quick Share interop</h3>
+              <h3 data-i18n="str3Title">Works with Android, PC, Mac &amp; iPhone</h3>
               <p data-i18n="str3Body">
-                MoShare speaks native Android Quick Share (_FC9F5ED42C8A._tcp.) using UKEY2 + D2D encryption while strictly rejecting undeclared PAYLOAD_TYPE_FILE IDs and capping pre-approval BYTES memory at 1 MB. BLE OOB prefetches are Mutex-serialized with 20s failure backoff and automatic SSID-only fallback if an OEM BSSID differs.
+                Send files to any computer or iPhone through its built-in web browser without installing a single app, or share directly with nearby Android and Windows devices via Quick Share. Runs smoothly on both older and newer phones.
               </p>
             </div>
             <div class="editorial-detail stat-list">
               <div class="stat-line">
-                <span data-i18n="str3Fact1Label">Android compatibility</span>
-                <strong class="mono">API 28–35 (Android 9–15)</strong>
+                <span data-i18n="str3Fact1Label">Android support</span>
+                <strong class="mono">Android 9 – 15</strong>
               </div>
               <div class="stat-line">
-                <span data-i18n="str3Fact2Label">Quick Share crypto</span>
-                <strong class="mono">UKEY2 + AES-CBC-HMAC</strong>
+                <span data-i18n="str3Fact2Label">PC &amp; iPhone</span>
+                <strong class="mono" data-i18n="str3Fact2Val">Any Browser</strong>
               </div>
               <div class="stat-line">
-                <span data-i18n="str3Fact3Label">Kotlin source footprint</span>
-                <strong class="mono">86 files • 38,319 LOC</strong>
+                <span data-i18n="str3Fact3Label">Package formats</span>
+                <strong class="mono">.apk .xapk .apks .apkm</strong>
               </div>
               <div class="stat-line">
-                <span data-i18n="str3Fact4Label">Test coverage</span>
-                <strong class="mono">118 Std + 123 Shizuku</strong>
+                <span data-i18n="str3Fact4Label">Languages</span>
+                <strong class="mono" data-i18n="str3Fact4Val">English &amp; Arabic RTL</strong>
               </div>
             </div>
           </article>
@@ -528,9 +534,9 @@ result:    BANK_SAFE_HITS=0</code></pre>
     <section class="section" id="editions">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="editionsHeading">Two signed editions. One clean codebase.</h2>
+          <h2 data-i18n="editionsHeading">Pick the version that fits you.</h2>
           <p data-i18n="editionsSub">
-            Pick the Bank-Safe Standard edition for everyday sharing, or the Shizuku edition when migrating full app data and silent split installs.
+            Choose Standard for everyday sharing with full banking-app safety, or Shizuku Edition if you want silent batch installs and full app-data transfer.
           </p>
         </div>
 
@@ -590,16 +596,16 @@ result:    BANK_SAFE_HITS=0</code></pre>
     <section class="section section-tinted section-download" id="download">
       <div class="container">
         <div class="download-intro">
-          <h2 data-i18n="downloadHeading">Download official signed APKs.</h2>
+          <h2 data-i18n="downloadHeading">Download MoShare for Android.</h2>
           <p data-i18n="downloadSub">
-            Every build is signed with MoShare’s release key, ships with SHA-256 verification sums, and receives automatic in-app OTA updates from GitHub Releases.
+            Free, ad-free, and officially signed. The app also notifies you when new updates are ready.
           </p>
           <div class="release-meta mono">
             <span id="release-tag">v2.0.3</span>
             <span aria-hidden="true">•</span>
-            <span>CN=MoShare, L=Cairo, C=EG</span>
+            <span data-i18n="metaFree">Free &amp; Ad-Free</span>
             <span aria-hidden="true">•</span>
-            <span>Android 9+ (API 28–35)</span>
+            <span>Android 9 – 15</span>
           </div>
         </div>
 
